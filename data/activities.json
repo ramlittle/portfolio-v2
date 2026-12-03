@@ -1,32 +1,37 @@
 [
-    
+    {
+        "title": "Data Hygiene and Data Privacy Workshop Orientation",
+        "image_url": "../img/dhdp.jpg",
+        "date": "December 1 to 4, 2026",
+        "description": "Data privacy is not just compliance. It is our responsibility, and it is part of good public service."
+    },
     {
         "title": "Tech Streams LED Wall Indoor and Outdoor Training",
-        "image_url": "https://i.ibb.co/v4vKTTYP/1a7f0662-78e1-46d7-9695-fc24b7e57e4a.jpg",
+        "image_url": "../img/techstream.jpg",
         "date": "September 08, 2026",
         "description": "This training allowed me to understand the concept of LED walls for events. The collapsible outdoor LED wall setup made me realize this part of the job is hard work and collaboration with team mates is very important!"
     },
     {
         "title": "Resource Speaker for Computer Literacy Training for Administrative Aide Personnel",
-        "image_url": "https://i.ibb.co/JjyfQPRn/c16ded13-b27d-4f06-8908-86942c4f6135.png",
+        "image_url": "../img/gsu.png",
         "date": "July 28-30, 2026",
         "description": " attended orientation and training regarding the eMAIFIP on the eGOV superapp under theMedical Assistance to Indigent and Financially Incapacitated Patients (MAIFIP) Program #HealthTech"
     },
     {
         "title": "Attended Training for eMAIFIP eGovPH Malasakit Program",
-        "image_url": "https://i.ibb.co/SDncLm8q/me.png",
+        "image_url": "../img/maifip.png",
         "date": "June 22-24, 2026",
         "description": " attended orientation and training regarding the eMAIFIP on the eGOV superapp under theMedical Assistance to Indigent and Financially Incapacitated Patients (MAIFIP) Program #HealthTech"
     },
     {
         "title": "Resource Speaker for Integrated Clinic System in Kalinga",
-        "image_url": "https://i.ibb.co/BppYmV8/5bb8d210-bc67-4d66-9fbd-9b45dbe3b02b.jpg",
+        "image_url": "../img/iclinic.jpg",
         "date": "October 2025",
         "description": "Thrilled to share my knowledge! 😊 Invited as a resource speaker for the Integrated Clinic System orientation and training for health workers in Kalinga. Excited to help healthcare pros leverage tech for better patient care! 💻🏥 #HealthTech"
     },
     {
         "title": "Active Directory and Cisco Network Associate Training",
-        "image_url": "https://i.ibb.co/G441ZymS/ce46234d-68b7-4a59-97af-bcaa5f8eb9d1.jpg",
+        "image_url": "../img/ccna.jpg",
         "date": "August 2025",
         "description": "Just wrapped up a 2-week intensive training on Active Directory and Cisco Network Associate - skills boosted! 🤩 Gained hands-on experience with network management and Cisco tech. Ready to apply these in real-world scenarios!"
     },
@@ -38,7 +43,7 @@
     },
     {
         "title": "Career Service Professional",
-        "image_url": "https://i.ibb.co/DDPtWHyr/498582560-10020081121347368-6808142086079046174-n.jpg",
+        "image_url": "../img/csc.jpg",
         "date": "March 2024",
         "description": "Big win! 🎉 Passed the Career Service Professional Exam, opening doors to government job opportunities. 😊 Eligible for entry-level positions in the public sector now!"
     },
@@ -56,13 +61,13 @@
     },
     {
         "title": "4-Month MERN Stack Web Development Bootcamp",
-        "image_url": "https://i.ibb.co/cSdLsTQ2/472684413-621273267140493-6586738661646533571-n.jpg",
+        "image_url": "../img/dictweb.jpg",
         "date": "August to December 2022",
         "description": "I graduated from the MERN Stack web development bootcamp under DICT and Uplift, where I honed my skills in MongoDB, Express, React, and Node.js. Our instructor, an industry expert, guided us through hands-on projects and real-world scenarios. Grateful for the opportunity to level up my web dev skills!"
     },
     {
         "title": "Client visit at the Call Center",
-        "image_url": "https://i.ibb.co/W4kJRyBF/e614d28d-452d-4cf1-8c1a-5411626e8949.jpg",
+        "image_url": "../img/derek.jpg",
         "date": "December 2021",
         "description": "Our team at NTU had a productive visit from our American client, Derek, who stopped by the office during the holidays. Despite the festive season, we made sure to give him a warm welcome and showcase our work. It was a great opportunity to build stronger relationships and discuss future collaborations."
     },
@@ -74,7 +79,7 @@
     },
     {
         "title": "Network Rack Setup and Cable Management",
-        "image_url": "https://i.ibb.co/9HMbHyvG/ab867e33-999d-4391-81c8-fe0ec8d38665.jpg",
+        "image_url": "../img/network.jpg",
         "date": "June to July 2020",
         "description": "Completed a successful cable management and network rack setup project for NTU. The process was smooth and efficient, ensuring optimal network performance and reliability. Proud of the team's hard work and dedication to delivering top-notch results"
     },
@@ -86,13 +91,13 @@
     },
     {
         "title": "5-day Basic Linux Training",
-        "image_url": "https://i.ibb.co/0VhNcpQm/37ce4ce6-56ed-4a7d-b467-9f0bd6156a37.jpg",
+        "image_url": "../img/linux.jpg",
         "date": "August 2017",
         "description": "I've had the opportunity to share my knowledge and skills with on-the-job trainees at NTU Training Institute, teaching them the fundamentals of Linux. It was a rewarding experience to see them grasp new concepts and apply them in real-world scenarios. I'm confident that this training will equip them with a solid foundation for their future careers in tech!"
     },
     {
         "title": "Entry Level Certifications",
-        "image_url": "https://i.ibb.co/bRqzBZ8J/received-199866029659251.jpg",
+        "image_url": "../img/nc2.jpg",
         "date": "April 2015",
         "description": "Leveled up! 🎉 Earned my Cisco CCENT and TESDA Computer Hardware Servicing NC 2 certifications after acing the exams. Proud of this achievement and ready for new tech challenges!"
     }
